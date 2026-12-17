@@ -73,7 +73,7 @@ class Direct {
     return pc
   }
   attach(pc,dc){
-    if(pc!==this.pc||dc.label!=='Nitrous Horizon1'||this.dc){dc.close();return}
+    if(pc!==this.pc||dc.label!=='NitrousHorizon1'||this.dc){dc.close();return}
     this.dc=dc
     dc.onopen=()=>{
       if(pc!==this.pc)return
@@ -119,7 +119,7 @@ class Direct {
     this.clock=performance.now()
     const pc=this.open()
     const id=this.id=newRoom()
-    this.attach(pc,pc.createDataChannel('Nitrous Horizon1',{ordered:false,maxRetransmits:0}))
+    this.attach(pc,pc.createDataChannel('NitrousHorizon1',{ordered:false,maxRetransmits:0}))
     await pc.setLocalDescription(await pc.createOffer())
     await this.publish(pc,id)
   }

@@ -5,7 +5,7 @@ import {sections,stageAt,STAGE,LENGTH,clamp} from './route.js'
 import {lineup} from './motor.js'
 import {icon} from './icons.js'
 
-const hostStore='Nitrous Horizon-host-v1',roomStore='Nitrous Horizon-drive-v1'
+const hostStore='NitrousHorizon-host-v1',roomStore='NitrousHorizon-drive-v1'
 const $=id=>document.getElementById(id)
 const errors={
   request:'Check the invitation code and try again.',
@@ -25,7 +25,7 @@ function remember(area,name,value){
 const row=(action,label,art,primary=false)=>'<button data-action="duo-'+action+'" class="row duplex'+(primary?' entry':'')+'">'+
   icon(art)+'<span>'+label+'</span></button>'
 function pairCode(code){return '<strong class="pairCode">'+code.slice(0,2)+' '+code.slice(2)+'</strong>'}
-const offline='Open the online version of Nitrous Horizon to join a private drive.'
+const offline='Open the online version of NitrousHorizon to join a private drive.'
 export class Duo{
   constructor(app,staging=false){
     this.app=app
@@ -261,7 +261,7 @@ export class Duo{
       this.refresh(true);$('inviteUrl')?.select();return
     }
     if(name==='share'&&this.waiting){
-      try{await navigator.share({title:'Nitrous Horizon · Private drive',url:this.invitation})}
+      try{await navigator.share({title:'NitrousHorizon · Private drive',url:this.invitation})}
       catch(e){if(e.name!=='AbortError')return this.act('copy')}
       return
     }

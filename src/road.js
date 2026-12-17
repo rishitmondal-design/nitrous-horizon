@@ -251,7 +251,7 @@ export function roadData(start){
 
 export function corridor(start,materials,data=roadData(start)){
   const g=new T.Group()
-  g.name='Nitrous Horizon • '+start+' m'
+  g.name='NitrousHorizon • '+start+' m'
   for(const {name,packet} of data){
     const geometry=new T.BufferGeometry()
     for(const key of ['position','normal','uv','tone']){

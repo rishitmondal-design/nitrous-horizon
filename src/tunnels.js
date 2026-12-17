@@ -1,4 +1,4 @@
-// Nitrous Horizon • Gallerie del Passo Sera
+// NitrousHorizon • Gallerie del Passo Sera
 // The artist file stores each tunnel against the same survey used for
 // driving. GAL1 encodes the unrolled (lateral, station, height) vertices
 // of those Blender meshes in millimetre-scale fixed point.
