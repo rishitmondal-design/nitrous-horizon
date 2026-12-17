@@ -1,6 +1,6 @@
-# Nitrous Horizon · Passo Sera
+# Nitrous Horizon 
 
-**[Play Nitrous Horizon in your browser](https://Nitrous Horizon-passo-sera.lexn8.chatgpt.site/)** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
+** · [Quick start](#development) · [Film notes](FILMS.md) · [MIT license](LICENSE)
 
 [![Verona Corsa 6S driving through the forest in Nitrous Horizon](media/Nitrous Horizon.png)](https://Nitrous Horizon-passo-sera.lexn8.chatgpt.site/)
 
